@@ -1,10 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="icon_bg">#0F1420</color>
-    <color name="bg">#0F1420</color>
-    <color name="card">#1A2133</color>
-    <color name="text">#FFFFFF</color>
-    <color name="muted">#8A94A8</color>
-    <color name="on">#2ECC71</color>
-    <color name="off">#3A4560</color>
+    <color name="icon_bg">#0B0F1A</color>
 </resources>
