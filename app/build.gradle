@@ -1,0 +1,42 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.nova.vpn'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'com.nova.vpn'
+        minSdk 26
+        targetSdk 34
+        versionCode 1
+        versionName '1.0'
+    }
+
+    signingConfigs {
+        nova {
+            storeFile file('nova.keystore')
+            storePassword 'nova1234'
+            keyAlias 'nova'
+            keyPassword 'nova1234'
+        }
+    }
+
+    buildTypes {
+        debug {
+            signingConfig signingConfigs.nova
+        }
+    }
+
+    compileOptions {
+        coreLibraryDesugaringEnabled true
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    implementation 'com.wireguard.android:tunnel:1.0.20230706'
+    coreLibraryDesugaring 'com.android.tools:desugar_jdk_libs:2.0.4'
+}
